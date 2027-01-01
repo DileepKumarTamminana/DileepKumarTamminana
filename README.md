@@ -3,14 +3,14 @@
 # Hi 👋, I'm Dileep Kumar Tamminana
 
 <a href="https://github.com/DileepKumarTamminana">
- <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Security+Analyst+%F0%9F%94%90;Cloud+Security+%26+CSPM+%E2%98%81%EF%B8%8F;Vulnerability+Management+%F0%9F%9B%A1%EF%B8%8F;DevSecOps+%26+CI%2FCD+Security+%E2%9A%99%EF%B8%8F;AI-Driven+Security+Automation+%F0%9F%A4%96" alt="Typing SVG" />
+ <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Security+Analyst+%F0%9F%94%90;DevSecOps+%26+Secure+SDLC+%E2%9A%99%EF%B8%8F;Vulnerability+Management+Specialist+%F0%9F%9B%A1%EF%B8%8F;Cloud+%26+Application+Security+%E2%98%81%EF%B8%8F;Security+Automation+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
-Securing cloud workloads, automating security checks in CI/CD pipelines, and reducing cyber risk through risk-based vulnerability management in regulated Life Sciences (GxP) environments.
+Building secure applications, automating security across CI/CD pipelines, and helping organizations reduce cyber risk through proactive vulnerability management.
 
 <br>
 
- <a href="https://github.com/DileepKumarTamminana">
+ <a href="https://github.com/DileepKumarTamminana" >
  <img src="https://komarev.com/ghpvc/?username=DileepKumarTamminana&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
  </a>
 
@@ -20,64 +20,50 @@ Securing cloud workloads, automating security checks in CI/CD pipelines, and red
 
 # 🚀 About Me
 
-I'm a **Security Analyst at Cognizant Technology Solutions** with **3.5+ years of experience** in **Cloud Security, Vulnerability Management, and DevSecOps** in regulated Life Sciences (GxP) environments.
+I'm a passionate Security Analyst at **Cognizant Technology Solutions** with **3.5+ years of experience** in regulated Life Sciences (GxP) environments, specializing in **Vulnerability Management, DevSecOps, Application Security, Cloud Security, and GitHub Advanced Security (GHAS)**.
 
-- ☁️ I secure AWS workloads with **Prisma Cloud (CSPM)** and manage the external attack surface with **CyCognito**
-- ⚙️ I build **SAST and SCA scanning (SonarQube, Snyk, GitHub Advanced Security)** into **GitHub Actions** CI/CD pipelines, following Shift-Left and Secure SDLC practices
-- 🛡️ I prioritise vulnerabilities with **Qualys VMDR**, using **CVSS, EPSS, and CISA KEV**, and drive remediation to closure through **ServiceNow**
-- 🤖 I use **AI-assisted workflows** (GitHub Copilot, LLM-based tools) to speed up finding triage, remediation guidance, and automation scripting
-- 📊 I report on security posture with **Power BI** and KPI/KRI metrics, aligned with **NIST CSF, ISO 27001, and CIS Benchmarks**
+I enjoy securing applications throughout the Software Development Life Cycle (SSDLC), integrating security into CI/CD pipelines, identifying vulnerabilities before production, and continuously improving enterprise security posture.
+
+My interests include Cyber Exposure Management (CEM), Secure SDLC, Cloud Security, GitHub Advanced Security, Threat Modeling, and Security Automation.
 
 ---
 
 # 💼 Professional Experience
 
-### 🏢 Security Analyst — Cognizant Technology Solutions
-📍 Hyderabad, India | Life Sciences Domain | *June 2023 – Present*
+**Security Analyst — Cognizant Technology Solutions** | June 2023 – Present
 
-**☁️ Cloud Security & AI-Driven Security Automation** — *July 2025 – Present*
-- Monitor and improve AWS security posture with Prisma Cloud (CSPM) against CIS Benchmarks
-- Integrate SAST/SCA scanning into GitHub Actions CI/CD pipelines, aligned to the OWASP Top 10
-- Bring previously untracked internet-facing assets under coverage with CyCognito
-- Introduced AI-assisted workflows into cloud security operations
+✔ Vulnerability Management
 
-**🛡️ Vulnerability Management** — *July 2023 – June 2025*
-- Triaged cloud and on-prem vulnerabilities with Qualys VMDR, weighing CVSS, EPSS, CISA KEV, and asset criticality
-- Coordinated patching and remediation through ServiceNow, closing Critical/High findings within SLA
-- Built Power BI dashboards for remediation progress, SLA compliance, and KPI/KRI metrics
-- Performed root-cause analysis on recurring findings in line with NIST CSF, ISO 27001, and GxP
+✔ DevSecOps & Secure SDLC
 
----
+✔ GitHub Advanced Security (GHAS)
 
-# 🏆 Key Achievements
+✔ Application & Cloud Security
 
-✅ **95% within-SLA closure** of Critical/High vulnerabilities through risk-based prioritisation
+✔ Security Risk Assessment
 
-✅ **Reduced MTTR** by standardising remediation workflows and adding GitHub Actions automation
+✔ Security Compliance
 
-✅ Supported multiple production releases with **zero major security incidents**
+✔ Security Reporting & Remediation
 
 ---
 
 # 🛠 Tech Stack
 
-### ☁️ Cloud Security
-AWS • Microsoft Azure • Prisma Cloud (CSPM) • CyCognito • Attack Surface Management • CIS Benchmarks
+### 🔐 Security
+GitHub Advanced Security (GHAS) • CodeQL • Dependabot • Secret Scanning • Qualys VMDR • Nessus • SonarQube • Snyk • Burp Suite • Trivy • Prisma Cloud • CyCognito • OWASP Top 10 • SAST • DAST • IAST • SCA
 
-### 🛡️ Vulnerability Management
-Qualys VMDR • Tenable Nessus • CVE • CVSS • EPSS • CISA KEV • Patch Management • Risk Assessment & Prioritisation
+### ☁️ Cloud & Containers
+Microsoft Azure • AWS • Docker • Kubernetes
 
-### ⚙️ DevSecOps & AppSec
-GitHub Actions • GitHub Advanced Security (GHAS) • CodeQL • Dependabot • SonarQube (SAST) • Snyk (SCA) • Burp Suite (DAST) • Trivy • Docker • OWASP Top 10 • Secure SDLC
+### 🚀 DevSecOps & CI/CD
+Git • GitHub Actions • Jenkins • CI/CD • YAML • Ansible
 
-### 📜 Frameworks & Compliance
-NIST CSF • ISO 27001 • MITRE ATT&CK • GxP Compliance
+### 💻 Programming & Automation
+Python • PowerShell • Bash • SQL
 
-### 📊 Reporting & ITSM
-Power BI • KPI/KRI Reporting • ServiceNow • Jira • SQL • Microsoft Excel
-
-### 💻 Automation & AI
-Python • Bash • YAML • Ansible • Linux • GitHub Copilot • AI/LLM Security
+### 📊 Monitoring & ITSM
+Splunk • ServiceNow • Jira • Power BI • Security Dashboards • Vulnerability Reporting
 
 ---
 
@@ -91,7 +77,7 @@ A sample Flask app wired with a full GitHub Actions security pipeline — SAST (
 
 ## 🛡 [Vulnerability Management Dashboard](https://github.com/DileepKumarTamminana/vuln-management-dashboard)
 
-A Python tool that ingests scanner output and applies CVSS-based severity bucketing, remediation SLA tracking, and risk prioritisation — generating clean HTML and Markdown reports.
+A Python tool that ingests scanner output and applies CVSS-based severity bucketing, remediation SLA tracking, and risk prioritization — generating clean HTML and Markdown reports.
 
 ---
 
@@ -113,15 +99,31 @@ Container image scanning with Trivy and Dockle, contrasting an insecure Dockerfi
 
 ---
 
-# 🏅 Certifications
+# 📂 Current Learning
+
+🛡️ Advanced Vulnerability Management
+
+☁️ Cloud Security Architecture
+
+🤖 AI for Cybersecurity
+
+🐍 Security Automation using Python
+
+---
+
+# 🏆 Certifications
 
 🏅 Qualys Certified: Vulnerability Management, Detection & Response (VMDR)
 
-🏅 GitHub Certified: GitHub Actions, GitHub Copilot, GitHub Advanced Security (GHAS)
+🏅 GitHub Advanced Security (GHAS)
 
-🏅 Microsoft Certified: Azure Fundamentals (AZ-900), Azure Data Fundamentals (DP-900)
+🏅 GitHub Actions
 
-🏅 Anthropic Certified: Claude Certified Architect – Foundations (CCA-F)
+🏅 GitHub Copilot
+
+🏅 Microsoft Azure AZ-900 & Microsoft Azure DP-900
+
+🏅 Claude Certified Architect – Foundations (CCA-F)
 
 🔗 [Verify my badges on Credly](https://www.credly.com/users/dileepkumartamminana)
 
@@ -129,24 +131,17 @@ Currently preparing for Security+ and AZ-500.
 
 ---
 
-# 🎓 Education
+# 📈 Areas of Interest
 
-**Bachelor of Technology (B.Tech), Electronics and Communication Engineering** — 2022
-MVGR College of Engineering, Vizianagaram, Andhra Pradesh
+🚀 Secure CI/CD
 
----
+🔍 Threat Modeling
 
-# 📂 Current Learning & Interests
+📊 Cyber Exposure Management
 
-☁️ Cloud Security Architecture
+🤖 Security Automation
 
-🔍 Cyber Exposure & Attack Surface Management
-
-🚀 Secure CI/CD & Threat Modelling
-
-🤖 AI for Cybersecurity & AI/LLM Security
-
-🐍 Security Automation using Python
+🧠 AI for Cybersecurity
 
 ---
 
@@ -176,12 +171,12 @@ MVGR College of Engineering, Vizianagaram, Andhra Pradesh
 
 I'm always interested in collaborating on:
 
-- 🔐 Cloud Security & DevSecOps projects
-- 🛡️ Vulnerability Management & risk-based prioritisation
-- 🚀 Secure CI/CD pipeline automation
+- 🔐 Cybersecurity & DevSecOps Projects
+- 🛡️ Vulnerability Management
+- ☁️ Cloud & Application Security
+- 🚀 Secure CI/CD Pipeline Automation
 - 🔍 GitHub Advanced Security (GHAS)
-- 🤖 AI-driven security automation
-- 📦 Open-source security projects
+- 📦 Open Source Security Projects
 
 ---
 
@@ -200,5 +195,3 @@ I'm always interested in collaborating on:
 <img src="./github-metrics-languages.svg" alt="Most Used Languages" />
 
 </div>
-
-Seen by Botcha Anil Kumar at 5:50 PM.
